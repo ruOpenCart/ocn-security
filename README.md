@@ -4,7 +4,7 @@
 
 Модуль работает на любой теме магазина: со штатной темой OpenCart, с AI Simple и с другими. Витрина не получает ни стилей, ни скриптов: пакет подменяет только обработчик `account/forgotten.confirm`, а страницу и форму рисует тема.
 
-Номер версии и совместимость — по [правилам OCN](../VERSIONING.md).
+Номер версии и совместимость — по [правилам OCN](https://github.com/ruOpenCart/opencart/blob/4.x.x.x-ru/ocn/VERSIONING.md).
 
 ## Требования
 
@@ -87,13 +87,13 @@
 
 Каталог пакета: `ocn_security.ocmod`. Будущий репозиторий: `ruOpenCart/ocn-security`.
 
-Общий код OCN (версия и совместимость, обновление, история и резервные копии, меню «OCN») встроен копией из [ocn-kit](../kit/README.md): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
+Общий код OCN (версия и совместимость, обновление, история и резервные копии, меню «OCN») встроен копией из [ocn-kit](https://github.com/ruOpenCart/ocn-kit): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
 
 ```text
 php ocn/kit/embed.php ocn/security/ocn_security.ocmod
 ```
 
-Живая копия для разработки, как у [слайдера](../slider/README.md#жёсткие-ссылки): жёсткие ссылки `upload/extension/ocn_security` на файлы пакета (добавьте путь в `.gitignore`, если создаёте её).
+Живая копия для разработки, как у [слайдера](https://github.com/ruOpenCart/ocn-slider/blob/main/README.md#жёсткие-ссылки): жёсткие ссылки `upload/extension/ocn_security` на файлы пакета (добавьте путь в `.gitignore`, если создаёте её).
 
 ### Проверки
 
