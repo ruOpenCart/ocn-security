@@ -6,6 +6,7 @@
   </div></div>
   <div class="container-fluid" id="ocn-security-editor">
     <div class="ocn-security-actions">
+      <button type="button" class="btn btn-light" data-settings-reset data-confirm="{{ text_settings_reset|escape('html_attr') }}"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> {{ button_settings_reset }}</button>
       <a class="btn btn-light" href="{{ back }}" data-back><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> {{ button_cancel }}</a>
       <button type="submit" form="form-security" class="btn btn-outline-primary"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i> {{ button_save }}</button>
       <button type="submit" form="form-security" class="btn btn-primary" data-close><i class="fa-solid fa-check" aria-hidden="true"></i> {{ button_save_close }}</button>

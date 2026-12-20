@@ -6,6 +6,12 @@
   const historyPanel = form.querySelector('[data-settings-history]')
   const tabs = [...form.querySelectorAll('[data-tab]')]
 
+  const reset = root.querySelector('[data-settings-reset]')
+  reset?.addEventListener('click', () => {
+    if (form.hasAttribute('aria-busy') || !window.confirm(reset.dataset.confirm)) return
+    location.reload()
+  })
+
   function select(button) {
     for (const item of tabs) {
       item.setAttribute('aria-selected', String(item === button))
