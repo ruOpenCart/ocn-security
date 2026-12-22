@@ -1,5 +1,13 @@
 # OCN: Security для OpenCart 4.1
 
+> **Вы используете это ПО на свой страх и риск. Автор не несёт никакой ответственности**
+>
+> Правила доступа могут заблокировать вход в админку. Сначала проверьте действие на тестовом магазине. Применяйте изменения в действующем магазине, только если понимаете последствия. Перед опасной операцией сделайте независимую резервную копию файлов и базы данных.
+>
+> **You use this software at your own risk. The author accepts no liability whatsoever.**
+>
+> Access rules may lock you out of the admin panel. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
+
 [Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_security.ocmod.zip`
 
 Защита восстановления пароля. На запрос со страницы «Забыли пароль?» гость всегда получает один и тот же ответ и переход на страницу входа, зарегистрирован адрес или нет, поэтому форму нельзя использовать для поиска покупателей. Число запросов на один адрес почты и с одного IP-адреса ограничено в скользящем периоде. Письмо, проверку ссылки и сохранение нового пароля по-прежнему выполняет OpenCart: пакет вызывает штатный `addToken` только для известного адреса в пределах лимита.
